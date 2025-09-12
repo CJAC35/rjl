@@ -1,4 +1,4 @@
-# b25_oposiciones
+# rjl Aplicación de registro de fichajes
 
 A new Flutter project.
 
